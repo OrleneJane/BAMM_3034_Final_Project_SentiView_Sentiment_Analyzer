@@ -247,7 +247,7 @@ st.sidebar.markdown("""
 **Team Members**  
 🛠️ Kim Russell De Leon — *C0930470*  
 🧠 MJ Magno — *C0932691*  
-💡 Orlene Jane Khare — *C0932340*  
+💡 Orlene Jane Bilog — *C0932340*  
 🎯 Rafael Apolinar — *C0932427*  
 📊 Rajendhar Reddy Nagam — *C0936000*
 
